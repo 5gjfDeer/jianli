@@ -1,0 +1,21 @@
+ManifestFileVersion: 0
+CRC: 3216885201
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f94a1a708f6489cc72a19aad5cfc353d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 5ad585dd02dfb5016c0dad519eab8f49
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f94a1a708f6489cc72a19aad5cfc353d
+HashAppended: 0
+ClassTypes:
+- Class: 49
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/ArtRes/DLL/HotFix_Project.pdb.txt
+- Assets/ArtRes/DLL/HotFix_Project.dll.txt
+Dependencies: []

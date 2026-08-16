@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UIRate
+  serializedVersion: 2
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 7d46ca0d621a368448438902fa22d1a9, type: 3}
+    - {fileID: 2800000, guid: 7c2e4b3d8130ee343a014936e225ff2c, type: 3}
+    - {fileID: 2800000, guid: 27eebe1d1b06c7a429fb2a467f235075, type: 3}
+    - {fileID: 2800000, guid: 0a0159eb7bb24724684d373c5d4de11e, type: 3}
+    - {fileID: 2800000, guid: 032602eacefa4be46adfda900c9dec50, type: 3}
+    - {fileID: 2800000, guid: ebe05e38e25c9834f84a83939ac0fb28, type: 3}
+    - {fileID: 2800000, guid: 271f701698ffd254a9719132eee31409, type: 3}
+    - {fileID: 2800000, guid: 721e460ab13052f428ec0eedc8872bad, type: 3}
+    - {fileID: 2800000, guid: 7e915cabdffe96f4d9f956e9625d37c5, type: 3}
+    - {fileID: 2800000, guid: 29e2c0639c2f64f4ab81c0f04342a564, type: 3}
+    - {fileID: 2800000, guid: aa89a5f31114a5f4e8442973acb45baf, type: 3}
+    - {fileID: 2800000, guid: e8c418563f4bce5439df03d952eff6ad, type: 3}
+    - {fileID: 2800000, guid: 2a476cce6b66f8d4986af3077f3170fd, type: 3}
+    - {fileID: 2800000, guid: aacec606ef476074c91c535170f15967, type: 3}
+    - {fileID: 2800000, guid: 299ffae5c6243e840ab99d602be4ad7c, type: 3}
+    - {fileID: 2800000, guid: 30e6e5ba65bc3fb4fb4a88b63818aa45, type: 3}
+    - {fileID: 2800000, guid: 40bb62e9f8b5b0e4f91f1b57d03c2312, type: 3}
+    - {fileID: 2800000, guid: 5f9dc83aa39a30843b450126513e16d1, type: 3}
+    - {fileID: 2800000, guid: b8f8250476569b44b925489960179d74, type: 3}
+    - {fileID: 2800000, guid: ee20bc8a7b876a449b3c95358f6a99cb, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 29e2c0639c2f64f4ab81c0f04342a564, type: 3}
+  - {fileID: 21300000, guid: aa89a5f31114a5f4e8442973acb45baf, type: 3}
+  - {fileID: 21300000, guid: b8f8250476569b44b925489960179d74, type: 3}
+  - {fileID: 21300000, guid: 299ffae5c6243e840ab99d602be4ad7c, type: 3}
+  - {fileID: 21300000, guid: aacec606ef476074c91c535170f15967, type: 3}
+  - {fileID: 21300000, guid: 271f701698ffd254a9719132eee31409, type: 3}
+  - {fileID: 21300000, guid: e8c418563f4bce5439df03d952eff6ad, type: 3}
+  - {fileID: 21300000, guid: ebe05e38e25c9834f84a83939ac0fb28, type: 3}
+  - {fileID: 21300000, guid: 40bb62e9f8b5b0e4f91f1b57d03c2312, type: 3}
+  - {fileID: 21300000, guid: 721e460ab13052f428ec0eedc8872bad, type: 3}
+  - {fileID: 21300000, guid: 5f9dc83aa39a30843b450126513e16d1, type: 3}
+  - {fileID: 21300000, guid: ee20bc8a7b876a449b3c95358f6a99cb, type: 3}
+  - {fileID: 21300000, guid: 30e6e5ba65bc3fb4fb4a88b63818aa45, type: 3}
+  - {fileID: 21300000, guid: 032602eacefa4be46adfda900c9dec50, type: 3}
+  - {fileID: 21300000, guid: 7e915cabdffe96f4d9f956e9625d37c5, type: 3}
+  - {fileID: 21300000, guid: 0a0159eb7bb24724684d373c5d4de11e, type: 3}
+  - {fileID: 21300000, guid: 7d46ca0d621a368448438902fa22d1a9, type: 3}
+  - {fileID: 21300000, guid: 27eebe1d1b06c7a429fb2a467f235075, type: 3}
+  - {fileID: 21300000, guid: 7c2e4b3d8130ee343a014936e225ff2c, type: 3}
+  - {fileID: 21300000, guid: 2a476cce6b66f8d4986af3077f3170fd, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - GoldTrophy
+  - Icon
+  - RestartBtn
+  - LeaderboardScreen
+  - LeaderboardList
+  - BoxBtn
+  - LandingScreenBg
+  - BackBtn
+  - LogoBg
+  - BronzeTrophy
+  - MoreGameBtn
+  - SilverTrophy
+  - Logo
+  - AudioBtn_off
+  - Frogie
+  - AudioBtn
+  - Arrow_left
+  - Arrow_up
+  - Arrow_right
+  - LeaderboardBtn
+  m_RenderDataMap: {}
+  m_Tag: UIRate
+  m_IsVariant: 0
+  m_IsPlaceholder: 0

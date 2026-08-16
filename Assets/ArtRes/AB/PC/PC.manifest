@@ -1,0 +1,10 @@
+ManifestFileVersion: 0
+CRC: 3732392439
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: loading_ui
+      Dependencies: {}
+    Info_1:
+      Name: res_dll
+      Dependencies: {}

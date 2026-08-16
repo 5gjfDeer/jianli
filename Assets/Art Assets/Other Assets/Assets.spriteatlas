@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Assets
+  serializedVersion: 2
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: a4e2b5d0826587d41b1e97f685e4c3b8, type: 3}
+    - {fileID: 2800000, guid: 9462f20cb44147e46bc67a6e42d4f5c9, type: 3}
+    - {fileID: 2800000, guid: 8b81431450e224e4fa25e05341a7887d, type: 3}
+    - {fileID: 2800000, guid: 1097c9905e97dff4e93f7f14e4321595, type: 3}
+    - {fileID: 2800000, guid: 6b17e6ba2bb28f4468d62cf8a5b5359a, type: 3}
+    - {fileID: 2800000, guid: 9bab56d01cca1ac46a422f69e69ac8f5, type: 3}
+    - {fileID: 2800000, guid: 5f379e37bddbd5f40b24d68e0e97610b, type: 3}
+    - {fileID: 2800000, guid: e1381f6957cd7e6448c2a2460d6447b4, type: 3}
+    - {fileID: 2800000, guid: cc2de2a1cb822d245aee41b2fa0f593d, type: 3}
+    - {fileID: 2800000, guid: 8c631c5a77aa6ad4080d872c43a3752d, type: 3}
+    - {fileID: 2800000, guid: e36422d52d5e0b944854752c7c73f099, type: 3}
+    - {fileID: 2800000, guid: 216b4a81cd37bf54fa9f307e6e94334d, type: 3}
+    - {fileID: 2800000, guid: f34ba03f8054fb24f8f02fd4341af77b, type: 3}
+    - {fileID: 2800000, guid: ad0929ea166359c4fa196cdd076a3a92, type: 3}
+    - {fileID: 2800000, guid: 86ed9821139378541a2746f1171d1b94, type: 3}
+    - {fileID: 2800000, guid: 03ed7c6dfbfdb66459ff8a18e2c371b3, type: 3}
+    - {fileID: 2800000, guid: bef7079efeb9a6843b3cda850a4ad8fa, type: 3}
+    - {fileID: 2800000, guid: 280569d9f47c64342bc05f6da91a491b, type: 3}
+    - {fileID: 2800000, guid: 682125a6988bb71409fdf49ed437b393, type: 3}
+    - {fileID: 2800000, guid: e8afa1d92a2aecf43a3e6d923aa274e2, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 1097c9905e97dff4e93f7f14e4321595, type: 3}
+  - {fileID: 21300000, guid: a4e2b5d0826587d41b1e97f685e4c3b8, type: 3}
+  - {fileID: 21300000, guid: 9bab56d01cca1ac46a422f69e69ac8f5, type: 3}
+  - {fileID: 21300000, guid: 86ed9821139378541a2746f1171d1b94, type: 3}
+  - {fileID: 21300000, guid: 216b4a81cd37bf54fa9f307e6e94334d, type: 3}
+  - {fileID: 21300000, guid: cc2de2a1cb822d245aee41b2fa0f593d, type: 3}
+  - {fileID: 21300000, guid: 8b81431450e224e4fa25e05341a7887d, type: 3}
+  - {fileID: 21300000, guid: e36422d52d5e0b944854752c7c73f099, type: 3}
+  - {fileID: 21300000, guid: 682125a6988bb71409fdf49ed437b393, type: 3}
+  - {fileID: 21300000, guid: 5f379e37bddbd5f40b24d68e0e97610b, type: 3}
+  - {fileID: 21300000, guid: e1381f6957cd7e6448c2a2460d6447b4, type: 3}
+  - {fileID: 21300000, guid: e8afa1d92a2aecf43a3e6d923aa274e2, type: 3}
+  - {fileID: 21300000, guid: 280569d9f47c64342bc05f6da91a491b, type: 3}
+  - {fileID: 21300000, guid: 8c631c5a77aa6ad4080d872c43a3752d, type: 3}
+  - {fileID: 21300000, guid: 6b17e6ba2bb28f4468d62cf8a5b5359a, type: 3}
+  - {fileID: 21300000, guid: ad0929ea166359c4fa196cdd076a3a92, type: 3}
+  - {fileID: 21300000, guid: 9462f20cb44147e46bc67a6e42d4f5c9, type: 3}
+  - {fileID: 21300000, guid: 03ed7c6dfbfdb66459ff8a18e2c371b3, type: 3}
+  - {fileID: 21300000, guid: bef7079efeb9a6843b3cda850a4ad8fa, type: 3}
+  - {fileID: 21300000, guid: f34ba03f8054fb24f8f02fd4341af77b, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - accs03
+  - 74c32e83fd71408eabb164f87103763f.jpeg~tplv-a9rns2rl98-downsize_watermark_1_5_b
+  - accs05
+  - Tree
+  - Fence
+  - Building02
+  - accs02
+  - d578828f32e641db958fe01c71b935b7.jpeg~tplv-a9rns2rl98-downsize_watermark_1_5_b
+  - Wood02
+  - Bg
+  - Building01
+  - Wood03
+  - Wood01
+  - Bush
+  - accs04
+  - Street
+  - accs01
+  - Wall
+  - Water
+  - Floor
+  m_RenderDataMap: {}
+  m_Tag: Assets
+  m_IsVariant: 0
+  m_IsPlaceholder: 0

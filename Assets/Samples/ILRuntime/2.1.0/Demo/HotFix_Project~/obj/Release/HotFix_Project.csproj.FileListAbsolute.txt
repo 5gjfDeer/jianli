@@ -1,0 +1,17 @@
+D:\unity\csjSDK\Assets\ArtRes\AB\PC\HotFix_Project.dll
+D:\unity\csjSDK\Assets\ArtRes\AB\PC\HotFix_Project.pdb
+D:\unity\csjSDK\Assets\Samples\ILRuntime\2.1.0\Demo\HotFix_Project~\obj\Release\HotFix_Project.csproj.CoreCompileInputs.cache
+D:\unity\csjSDK\Assets\Samples\ILRuntime\2.1.0\Demo\HotFix_Project~\obj\Release\HotFix_Project.dll
+D:\unity\csjSDK\Assets\Samples\ILRuntime\2.1.0\Demo\HotFix_Project~\obj\Release\HotFix_Project.pdb
+D:\unity\csjSDK\Assets\ArtRes\AB\DLL\HotFix_Project.dll
+D:\unity\csjSDK\Assets\ArtRes\AB\DLL\HotFix_Project.pdb
+D:\unity\csjSDK\Assets\Samples\ILRuntime\2.1.0\Demo\HotFix_Project~\obj\Release\HotFix_Project.csproj.AssemblyReference.cache
+D:\unity\csjSDK\Assets\ArtRes\DLL\HotFix_Project.dll
+D:\unity\csjSDK\Assets\ArtRes\DLL\HotFix_Project.pdb
+E:\unity\csjSDK\Assets\ArtRes\DLL\HotFix_Project.dll
+E:\unity\csjSDK\Assets\ArtRes\DLL\HotFix_Project.pdb
+E:\unity\csjSDK\Assets\Samples\ILRuntime\2.1.0\Demo\HotFix_Project~\obj\Release\HotFix_Project.csproj.AssemblyReference.cache
+E:\unity\csjSDK\Assets\Samples\ILRuntime\2.1.0\Demo\HotFix_Project~\obj\Release\HotFix_Project.csproj.CoreCompileInputs.cache
+E:\unity\csjSDK\Assets\Samples\ILRuntime\2.1.0\Demo\HotFix_Project~\obj\Release\HotFix_Project.csproj.CopyComplete
+E:\unity\csjSDK\Assets\Samples\ILRuntime\2.1.0\Demo\HotFix_Project~\obj\Release\HotFix_Project.dll
+E:\unity\csjSDK\Assets\Samples\ILRuntime\2.1.0\Demo\HotFix_Project~\obj\Release\HotFix_Project.pdb

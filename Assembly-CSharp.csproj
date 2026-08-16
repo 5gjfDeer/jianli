@@ -1,0 +1,1586 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Generated file, do not modify, your changes will be overwritten (use AssetPostprocessor.OnGeneratedCSProject) -->
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.20506</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <RootNamespace></RootNamespace>
+    <ProjectGuid>{537DCA63-01B2-66BF-3B12-DC8ABF97D5F8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <BaseDirectory>.</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Temp\bin\Debug\</OutputPath>
+    <DefineConstants>UNITY_2021_3_45;UNITY_2021_3;UNITY_2021;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;UNITY_INCLUDE_TESTS;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_UNET;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_NATIVE_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_RUNTIME_PERMISSIONS;ENABLE_ENGINE_CODE_STRIPPING;ENABLE_ONSCREEN_KEYBOARD;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;ENABLE_VIDEO;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;PLATFORM_ANDROID;TEXTCORE_1_0_OR_NEWER;UNITY_ANDROID;UNITY_ANDROID_API;ENABLE_EGL;ENABLE_NETWORK;ENABLE_RUNTIME_GI;ENABLE_CRUNCH_TEXTURE_COMPRESSION;UNITY_CAN_SHOW_SPLASH_SCREEN;UNITY_HAS_GOOGLEVR;UNITY_HAS_TANGO;ENABLE_SPATIALTRACKING;ENABLE_ETC_COMPRESSION;PLATFORM_EXTENDS_VULKAN_DEVICE;PLATFORM_HAS_MULTIPLE_SWAPCHAINS;UNITY_ANDROID_SUPPORTS_SHADOWFILES;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;ENABLE_UNITYADS_RUNTIME;UNITY_UNITYADS_API;ENABLE_MONO;NET_STANDARD_2_0;NET_STANDARD;NET_STANDARD_2_1;NETSTANDARD;NETSTANDARD2_1;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_IG;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_INPUT_SYSTEM;TEXTCORE_FONT_ENGINE_1_5_OR_NEWER;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169;USG0001</NoWarn>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Temp\bin\Release\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169;USG0001</NoWarn>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoConfig>true</NoConfig>
+    <NoStdLib>true</NoStdLib>
+    <AddAdditionalExplicitAssemblyReferences>false</AddAdditionalExplicitAssemblyReferences>
+    <ImplicitlyExpandNETStandardFacades>false</ImplicitlyExpandNETStandardFacades>
+    <ImplicitlyExpandDesignTimeFacades>false</ImplicitlyExpandDesignTimeFacades>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ProjectTypeGuids>{E097FAD1-6243-4DAD-9C02-E9B9EFC3FFC1};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <UnityProjectGenerator>Package</UnityProjectGenerator>
+    <UnityProjectGeneratorVersion>2.0.22</UnityProjectGeneratorVersion>
+    <UnityProjectGeneratorStyle>Legacy</UnityProjectGeneratorStyle>
+    <UnityProjectType>Game:1</UnityProjectType>
+    <UnityBuildTarget>Android:13</UnityBuildTarget>
+    <UnityVersion>2021.3.45f2c1</UnityVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Analyzer Include="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\Image.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\09_Reflection\ReflectionDemo.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\ILTypeInstance.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ManifestResourceAttributes.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeSpecification.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\TypeSystem\ILType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbConstant.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\ProjectInfo.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Reflection\ILRuntimeFieldInfo.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\SDK.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Reflection\ILRuntimeConstructorInfo.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Enviorment\CLRRedirections.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\Method\ILMethod.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\RewardBundleModel.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\StackFrameInfo.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\AssemblyFlags.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\DebugMessageType.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Mediation\MediationAdSlot.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Ad\ExpressAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\GuidHeap.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\12_Performance\Performance.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\TypeSystem\IType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MethodCallingConvention.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Security.Cryptography\CryptoConvert.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\CLRBinding\CLRBindingUtils.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\IConstantProvider.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\LitJson\JsonMapper.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Mediation\MediationNativeManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\SecurityDeclaration.cs" />
+    <Compile Include="Assets\Scripts\GamePlay\MapManager.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\PangleTools.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Mediation\MediationFullScreenManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\Section.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Mediation\MediationFullScreenManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\BinaryStreamReader.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\PrivacyConfiguration.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\11_ValueTypeBinding\QuaternionBinder.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono\MergeSort.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IVideoAdListener.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\SCBreakpointHit.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\CSExecute.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\Optimizer.ELDC.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbTokenLine.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\FileAttributes.cs" />
+    <Compile Include="Assets\Scripts\SingletonAutoMono.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\AssemblyHashAlgorithm.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\Method\CLRMethod.cs" />
+    <Compile Include="Assets\AB\ILRuntime\HybridPatch\InjectionContext.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\StepTypes.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Mediation\MediationPreloadRequestInfo.cs" />
+    <Compile Include="Assets\Scripts\PlayFab\PlayFabManager.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Mediation\MediationNativeManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\AssemblyInfo.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\DataDirectory.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Mediation\MediationRewardManager.cs" />
+    <Compile Include="Assets\Example\LogUtils.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\SCResolveVariableResult.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\DislikeInteractionCallback.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Mono.Cecil.Pdb\SymDocumentWriter.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Ad\BUSplashAd.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\08_MonoBehaviour\MonoBehaviourDemo.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\FunctionPointerType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\Modifiers.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Ad\NativeAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IExpressBannerAdListener.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Ad\ExpressBannerAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\Code.cs" />
+    <Compile Include="Assets\Example\ExampleRewardAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ModuleKind.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\PdbHeap.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MemberReference.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Stack\StackObject.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IFeedAdInteractionListener.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Mediation\MediationBannerManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\FieldAttributes.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Stack\StackObjectAllocator.cs" />
+    <Compile Include="Assets\Scripts\PlayFab\PlayFabLogin.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MethodSpecification.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\AssemblyNameDefinition.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\Optimizer.Utils.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\02_Invocation\Invocation.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Enviorment\CrossBindingAdaptor.cs" />
+    <Compile Include="Assets\AB\ILRuntime\HybridPatch\MethodPatchContext.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\ImageWriter.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeDefinitionCollection.cs" />
+    <Compile Include="Assets\Scripts\GamePlay\MoveForword.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\PropertyReference.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\OpCodes\OpCodeEnum.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Ad\DrawFeedAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\ILProcessor.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeParser.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\CLRBinding\ValueTypeBindingGenerator.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbFileHeader.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Mediation\MediationAdEcpmInfo.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\EventAttributes.cs" />
+    <Compile Include="Assets\Scripts\UI\AB\LoadingPanel.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MemberDefinitionCollection.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\IRewardAdPlayAgainController.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Mediation\MediationSplashRequestInfo.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Mediation\MediationAdSlot.cs" />
+    <Compile Include="Assets\AB\ILRuntime\HybridPatch\ReflectionReferences.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MethodSemanticsAttributes.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\AsyncJITCompileWorker.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\mdb\Mono.CompilerServices.SymbolWriter\MonoSymbolFile.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\04_Inheritance\Inheritance.cs" />
+    <Compile Include="Assets\Scripts\Camera\CameraController.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Mono.Cecil.Pdb\NativePdbReader.cs" />
+    <Compile Include="Assets\Scripts\UI\PlayButton.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\OpCodes\OpCodeREnum.cs" />
+    <Compile Include="Assets\Scripts\AB\Main.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\AdSlot.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\StringHeap.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\UnityDispatcher.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Mediation\MediationSplashManager.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Ad\ExpressAd.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\LitJson\JsonData.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Mediation\MediationConfigUserInfoForSegment.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ParameterDefinition.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\CLRBinding\BindingCodeGenerator.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\DbiSecCon.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\SCAttachResult.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MethodReference.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Expressions\EvalExpression.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Stack\StackFrame.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\07_Coroutine\CoroutineDemo.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Enviorment\ValueTypeBinder.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Ad\DrawFeedAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Ad\FeedAd.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\LitJson\Lexer.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\11_ValueTypeBinding\Vector2Binder.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbDebugException.cs" />
+    <Compile Include="Assets\Scripts\AB\ABMgr.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Mediation\MediationBannerManager.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\ISplashAdListener.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\BreakpointInfo.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\ITTAdInteractionListener.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Pangle.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Expressions\Parser.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\AssemblyDefinition.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\BaseAssemblyResolver.cs" />
+    <Compile Include="Assets\Example\Example.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\06_CLRBinding\CLRBindingDemo.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\SourceLocationProvider.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\ClientBiddingUtils.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\mdb\Mono.Cecil.Mdb\MdbReader.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\ByteBuffer.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\NativeType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\EventDefinition.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\Import.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Enviorment\DelegateManager.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\LitJson\JsonMockWrapper.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\AdSlotType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MethodAttributes.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IInteractionAdInteractionListener.cs" />
+    <Compile Include="Assets\Example\ExampleFeedAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ICustomAttributeProvider.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MethodReturnType.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\RewardBundleModel.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\JITCompiler.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\AdNative.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\Utilities.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\Heap.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\FieldReference.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\TypeSystem\CLRType.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Enviorment\CrossBindingMethodInfo.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IAppDownloadListener.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Ad\NativeAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IExpressBannerInteractionListener.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\LitJson\ParserToken.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ModuleReference.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Mediation\MediationNativeManager.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Pangle.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\IMethodSignature.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\PortablePdb.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\AdDislike.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\GenericInstanceType.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Other\UncheckedList.cs" />
+    <Compile Include="Assets\Example\AppDownloadListener.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Mediation\MediationShakeViewListener.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\CSEnumChildren.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbReader.cs" />
+    <Compile Include="Assets\AB\ILRuntime\HybridPatch\CecilExtensions.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\SCEnumChildrenResult.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono\StreamExtensions.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\PangleConfiguration.cs" />
+    <Compile Include="Assets\Example\ExampleDrawFeedAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\VariableReference.cs" />
+    <Compile Include="Assets\Scripts\AB\ABUpdateMgr.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\DbiHeader.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\OpCodes.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\AdSlotTypeAndroid.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\Interfaces.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\PlayAgainCallbackBean.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbFunction.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ExportedType.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Enviorment\AppDomain.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Mediation\MediationRewardManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MethodReferenceComparer.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\ILRuntimePatchAttribute.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\DefaultAssemblyResolver.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Ad\RewardVideoAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbScope.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Mono.Cecil.Pdb\ISymUnmanagedDocumentWriter.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Other\DelegateExportAttribute.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\PInvokeInfo.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\CLRBinding\BindingGeneratorExtensions.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Ad\FullScreenVideoAd.cs" />
+    <Compile Include="Assets\Scripts\IL\ILRuntimeMgr.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\Method\IMethodExtensions.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\CSResolveVariable.cs" />
+    <Compile Include="Assets\Scripts\UI\Leaderboard.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\CSDeleteBreakpoint.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\TextMap.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\CvInfo.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Mediation\MediationSplashManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbException.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\CLRBinding\FieldBindingGenerator.cs" />
+    <Compile Include="Assets\AB\ILRuntime\HybridPatch\PatchInfo\AssemblyInfo.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\CLRBinding\MethodBindingGenerator.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\GenericParameterAttributes.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ParameterAttributes.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\IClientBidding.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Mediation\MediationSplashManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\BitAccess.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeDefinition.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\ILIntepreter.Register.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\BreakpointConditionExpressionVisitor.cs.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\CLRBinding\ConstructorBindingGenerator.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\CodeWriter.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\AdDislike.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Ad\DrawFeedAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\AdNative.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\mdb\Mono.CompilerServices.SymbolWriter\SymbolWriterImpl.cs" />
+    <Compile Include="Assets\Scripts\UI\UIManager.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\Optimizer.RegisterCleanup.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\04_Inheritance\InheritanceAdapter.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\PinnedType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Mono.Cecil.Pdb\SymWriter.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\AssemblyReader.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Expressions\Lexer.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Mono.Cecil.Pdb\ISymUnmanagedWriter2.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Other\ByReferenceKeyComparer.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Mono.Cecil.Pdb\NativePdbWriter.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\08_MonoBehaviour\MonoBehaviourAdapter.cs" />
+    <Compile Include="Assets\Scripts\Frog\PlayerController.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Reflection\ILRuntimePropertyInfo.cs" />
+    <Compile Include="Assets\Example\MediationLocalConfig.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\BlobHeap.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\mdb\Mono.Cecil.Mdb\MdbWriter.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MarshalInfo.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\FieldDefinition.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Collections.Generic\Collection.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MetadataResolver.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\Instruction.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ArrayType.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\DebugService.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ParameterDefinitionCollection.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeComparisonMode.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Collections.Generic\ReadOnlyCollection.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\01_HelloWorld\HelloWorld.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\Treatments.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\AssemblyLinkedResource.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Other\ThreadSafeDictionary.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\ExceptionHandler.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbSource.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\CodeBasicBlock.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\DebugSocket.cs" />
+    <Compile Include="Assets\Scripts\GamePlay\TransitionManager.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\DebuggerServer\DebuggerServer.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\ILIntepreter.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\LinkedResource.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\GenericInstanceMethod.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\PangleTools.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MethodDefinition.cs" />
+    <Compile Include="Assets\Scripts\GamePlay\GameManager.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\AppDownloadListener.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IRewardVideoAdListener.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbLine.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\AdConst.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeAttributes.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Reflection\ILRuntimeMethodInfo.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Mono.Cecil.Pdb\ModuleMetadata.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TargetRuntime.cs" />
+    <Compile Include="Assets\Example\ExampleFullScreenVideoAd.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\Utils\Extensions.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\NativeAdManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\IMetadataScope.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\CustomAttribute.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\CSResolveIndexer.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ParameterReference.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\AssemblyNameReference.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\EventReference.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Mediation\MediationFullScreenManager.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\AndroidBundleWrapper.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Mediation\MediationAdLoadInfo.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Ad\RewardVideoAd.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\07_Coroutine\CoroutineAdapter.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\UserStringHeap.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Enviorment\CrossBindingCodeGenerator.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Security.Cryptography\CryptoService.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Stack\RuntimeStack.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Mono.Cecil.Pdb\PdbHelper.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\03_Delegate\DelegateDemo.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Ad\NativeAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\ISplashAdInteractionListener.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\AdDislike.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IExpressAdListener.cs" />
+    <Compile Include="Assets\Scripts\UI\ScoreRecord.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\MethodBody.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Ad\RewardVideoAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\AdOrientationAndroid.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\VariantType.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IDrawFeedAdListener.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\VariableDefinition.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\EmbeddedResource.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Mediation\MediationRewardManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\IMarshalInfoProvider.cs" />
+    <Compile Include="Assets\AB\ILRuntime\HybridPatch\PatchInfo\HashingUtility.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Other\NeedAdaptorAttribute.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IFeedAdListener.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\mdb\Mono.CompilerServices.SymbolWriter\MonoSymbolWriter.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeResolver.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Reflection\ILRuntimeWrapperType.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Extensions.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Reflection\ILRuntimeType.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\VariableInfo.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\LitJson\JsonException.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\05_CLRRedirection\CLRRedirectionDemo.cs" />
+    <Compile Include="Assets\Example\ExampleSplashAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IDislikeInteractionListener.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\Resource.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\SDKConfiguration.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\CLRBinding\CommonBindingGenerator.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\SCBindBreakpointResult.cs" />
+    <Compile Include="Assets\Scripts\Csj\network.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\ILRuntimeJITAttribute.cs" />
+    <Compile Include="Assets\AB\ILRuntime\HybridPatch\AssemblyInjector.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ReferenceType.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Ad\FeedAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IRewardAdInteractionListener.cs" />
+    <Compile Include="Assets\Scripts\GamePlay\Spaner.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\AdNative.cs" />
+    <Compile Include="Assets\Scripts\GamePlay\Block.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\CodedIndex.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\Optimizer.InlineMethod.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Other\UncheckedStack.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\BinaryStreamWriter.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\SCThreadStarted.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\DataStream.cs" />
+    <Compile Include="Assets\AB\ILRuntime\HybridPatch\AssemblyPatch.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\mdb\Mono.CompilerServices.SymbolWriter\SourceMethodBuilder.cs" />
+    <Compile Include="Assets\Scripts\Utilities\EventHandler.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\AdOrientation.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\TableHeap.cs" />
+    <Compile Include="Assets\Scripts\Csj\AdvertisementManager.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Utils.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\AdSlot.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\INativeAdListener.cs" />
+    <Compile Include="Assets\Example\ExampleExpressBannerAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\OpCode.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Ad\ExpressBannerAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\IMetadataTokenProvider.cs" />
+    <Compile Include="Assets\Example\ExampleBannerAd.cs" />
+    <Compile Include="Assets\Example\CSJMDAdPositionId.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\Consts.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Mediation\MediationConfig.cs" />
+    <Compile Include="Assets\Example\TTAdInteractionListener.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\TypeSystem\ValueTypeInitInfo.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Reflection\ILRuntimeParameterInfo.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\BitSet.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\DbiModuleInfo.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono\Empty.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\PropertyDefinition.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\CSBindBreakpoint.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\MetadataToken.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\IntHashTable.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\SequencePoint.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Expressions\Token.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\11_ValueTypeBinding\Vector3Binder.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\Row.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono\Disposable.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeSystem.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\ElementType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\Buffers.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\Method\ExceptionHandler.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\AssemblyWriter.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\Optimizer.BCP.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\DbiDbgHdr.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\SDK.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Ad\FullScreenVideoAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Ad\FullScreenVideoAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\CodeReader.cs" />
+    <Compile Include="Assets\Example\ExampleExpressFeedAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Ad\ExpressAd.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\SCStepComplete.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Ad\BUSplashAd.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\ImageReader.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\10_LitJson\LitJsonDemo.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\BreakPointContext.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbLines.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\ClientBidManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\PropertyAttributes.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.PE\ByteBufferEqualityComparer.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\GenericParameter.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\Method\IMethod.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\GenericParameterResolver.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Ad\BUSplashAd.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\LitJson\JsonWriter.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Mediation\MediationAdSlot.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\OpCodes\OpCode.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Reflection\Extensions.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IFullScreenVideoAdListener.cs" />
+    <Compile Include="Assets\LoadRush.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\ILRuntimeException.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\Scripts\Examples\11_ValueTypeBinding\ValueTypeBindingDemo.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Enviorment\InvocationContext.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\Ad\FeedAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Mediation\MediationPrivacyConfig.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\iOS\AdSlot.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeReference.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\CallSite.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\SCModuleLoaded.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono\Type.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Dummy\Pangle.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\TypeReferenceEqualityComparer.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IExpressAdInteractionListener.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbFile.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\IMemberDefinition.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Adaptors\CLRCrossBindingAdaptors.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbInfo.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Mediation\MediationBannerManager.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\PdbSlot.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\IRewardBundleModel.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\LitJson\IJsonWrapper.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\PointerType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\IGenericParameterProvider.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MetadataSystem.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Debugger\Protocol\CSStep.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\Symbols.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\RegisterVM\Optimizer.FCP.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\ModuleDefinition.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\Ad\ExpressBannerAd.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\SDK.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\IGenericInstance.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\MethodImplAttributes.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Metadata\TokenType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\WindowsRuntimeProjections.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Api\Listener\IFullScreenVideoAdInteractionListener.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\mdb\Mono.CompilerServices.SymbolWriter\MonoSymbolTable.cs" />
+    <Compile Include="Assets\AB\ILRuntime\Runtime\Intepreter\DelegateAdapter.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil.Cil\Document.cs" />
+    <Compile Include="Assets\Samples\ILRuntime\2.1.0\Demo\LitJson\JsonReader.cs" />
+    <Compile Include="Assets\AB\ILRuntime\CLR\TypeSystem\ILGenericParameterType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\symbols\pdb\Microsoft.Cci.Pdb\MsfDirectory.cs" />
+    <Compile Include="Assets\CSJ\Scripts\Implementation\Android\TTAdInteractionListener.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\SentinelType.cs" />
+    <Compile Include="Assets\AB\Mono.Cecil\Mono.Cecil\PInvokeAttributes.cs" />
+    <Compile Include="Assets\AB\ILRuntime\HybridPatch\PatchGenerator.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\AB\Dependencies\netstandard2.0\ILRuntime.Mono.Cecil.dll" />
+    <None Include="Assets\AB\Dependencies\netstandard2.0\ILRuntime.Mono.Cecil.Mdb.dll" />
+    <None Include="Assets\ArtRes\DLL\UnityEngine.ParticleSystemModule.dll" />
+    <None Include="Assets\StreamingAssets\HotFix_Project.dll" />
+    <None Include="Assets\AB\Dependencies\netstandard2.0\ILRuntime.Mono.Cecil.Pdb.dll" />
+    <None Include="Assets\StreamingAssets\ABCompareInfo.txt" />
+    <None Include="Assets\ArtRes\AB\PC\ABCompareInfo.txt" />
+    <None Include="Assets\ArtRes\DLL\HotFix_Project.dll.txt" />
+    <None Include="Assets\AB\Dependencies\netstandard2.0\DynamicExpresso.Core.dll" />
+    <None Include="Assets\AB\Dependencies\netstandard2.0\Microsoft.CodeAnalysis.dll" />
+    <None Include="Assets\AB\Dependencies\netstandard2.0\Microsoft.CodeAnalysis.CSharp.dll" />
+    <None Include="Assets\ArtRes\DLL\UnityEngine.Physics2DModule.dll" />
+    <None Include="Assets\ArtRes\AB\Android\ABCompareInfo.txt" />
+    <None Include="Assets\ArtRes\DLL\HotFix_Project.pdb.txt" />
+    <None Include="Assets\AB\Mono.Cecil\LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.AIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ARModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.ARModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AccessibilityModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.AccessibilityModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.AndroidJNIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.AnimationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.AudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClothModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.ClothModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CrashReportingModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.CrashReportingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DSPGraphModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.DSPGraphModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.DirectorModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GIModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.GIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GameCenterModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.GameCenterModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.GridModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.GridModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.HotReloadModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.HotReloadModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.InputModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.JSONSerializeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.LocalizationModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.LocalizationModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PerformanceReportingModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.PerformanceReportingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.Physics2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ProfilerModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.ProfilerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.ScreenCaptureModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.SharedInternalsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteMaskModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteMaskModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteShapeModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteShapeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.StreamingModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.StreamingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubstanceModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.SubstanceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SubsystemsModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.SubsystemsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TLSModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.TLSModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainPhysicsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreTextEngineModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TilemapModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.TilemapModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UIElementsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsNativeModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UIElementsNativeModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIWidgetsModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UIWidgetsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UNETModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UNETModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UmbraModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UmbraModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityAnalyticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsCommonModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityAnalyticsCommonModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityConnectModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityConnectModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityCurlModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityCurlModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityTestProtocolModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityTestProtocolModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.VFXModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VRModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.VRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VehiclesModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.VehiclesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.VideoModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.WindModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.WindModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.XRModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEngine.XRModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.CoreModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.DeviceSimulatorModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.DeviceSimulatorModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.DiagnosticsModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.DiagnosticsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.GraphViewModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.GraphViewModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.PackageManagerUIModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.PackageManagerUIModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.QuickSearchModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.QuickSearchModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.SceneTemplateModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.SceneTemplateModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreFontEngineModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreFontEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreTextEngineModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreTextEngineModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIBuilderModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.UIBuilderModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsSamplesModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsSamplesModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UIServiceModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.UIServiceModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UnityConnectModule">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\Managed\UnityEngine\UnityEditor.UnityConnectModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>Assets\ArtRes\DLL\UnityEngine.Physics2DModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Assets\Plugins\Newtonsoft.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>Assets\ArtRes\DLL\UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
+      <HintPath>Library\PackageCache\com.unity.visualscripting@1.9.4\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.iOS.Extensions.Xcode">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\PlaybackEngines\iOSSupport\UnityEditor.iOS.Extensions.Xcode.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.iOS.Extensions.Common">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\PlaybackEngines\iOSSupport\UnityEditor.iOS.Extensions.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Android.Types">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\PlaybackEngines\AndroidPlayer\Unity.Android.Types.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Android.Gradle">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\PlaybackEngines\AndroidPlayer\Unity.Android.Gradle.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="netstandard">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\ref\2.1.0\netstandard.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Primitives">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\Microsoft.Win32.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.AppContext">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.AppContext.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Buffers">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Buffers.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Concurrent">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.Concurrent.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.NonGeneric">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.NonGeneric.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Collections.Specialized">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.Specialized.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.EventBasedAsync">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.EventBasedAsync.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Primitives">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.TypeConverter">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.TypeConverter.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Console">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Console.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data.Common">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Data.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Contracts">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Contracts.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Debug">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Debug.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.FileVersionInfo">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.FileVersionInfo.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Process.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.StackTrace">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.StackTrace.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.TextWriterTraceListener">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.TextWriterTraceListener.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Tools">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Tools.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.TraceSource">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.TraceSource.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Diagnostics.Tracing">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Tracing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing.Primitives">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Drawing.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Dynamic.Runtime">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Dynamic.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Calendars">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Globalization.Calendars.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Globalization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Globalization.Extensions">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Globalization.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.Compression.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.ZipFile">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.Compression.ZipFile.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.DriveInfo">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.DriveInfo.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Primitives">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Watcher">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.Watcher.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.IsolatedStorage">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.IsolatedStorage.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.MemoryMappedFiles">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.MemoryMappedFiles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Pipes">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.Pipes.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.UnmanagedMemoryStream">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.UnmanagedMemoryStream.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Expressions">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.Expressions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Parallel">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.Parallel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Linq.Queryable">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.Queryable.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Memory.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Http.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.NameResolution">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.NameResolution.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.NetworkInformation">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.NetworkInformation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Ping">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Ping.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Requests">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Requests.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Security">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Security.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.Sockets">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Sockets.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebHeaderCollection">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.WebHeaderCollection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebSockets.Client">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.WebSockets.Client.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net.WebSockets">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.WebSockets.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics.Vectors">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Numerics.Vectors.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ObjectModel">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ObjectModel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.DispatchProxy">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.DispatchProxy.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Emit.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.ILGeneration">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Emit.ILGeneration.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.Lightweight">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Emit.Lightweight.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Extensions">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Primitives">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.Reader">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Resources.Reader.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.ResourceManager">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Resources.ResourceManager.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Resources.Writer">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Resources.Writer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.VisualC">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.CompilerServices.VisualC.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Extensions">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Handles">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Handles.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.InteropServices.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Numerics">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Numerics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Formatters">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Formatters.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Json">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Json.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Primitives">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Xml">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Claims">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Claims.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Csp">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Csp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.Principal">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Principal.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Security.SecureString">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.SecureString.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encoding">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Text.Encoding.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.Encoding.Extensions">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Text.Encoding.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Text.RegularExpressions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Overlapped">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Overlapped.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Tasks.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Tasks.Extensions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Parallel">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Tasks.Parallel.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Thread.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.ThreadPool">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.ThreadPool.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Threading.Timer">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Timer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ValueTuple">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ValueTuple.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.ReaderWriter">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.ReaderWriter.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XDocument">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XmlDocument">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XmlDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XmlSerializer">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XmlSerializer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XPath.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath.XDocument">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XPath.XDocument.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.WindowsRuntime">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="mscorlib">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\mscorlib.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Data.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Drawing.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.IO.Compression.FileSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Net">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Net.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Numerics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Runtime.Serialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.ServiceModel.Web">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ServiceModel.Web.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Transactions">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Transactions.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Web.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Windows">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Windows.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.Linq.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Serialization">
+      <HintPath>D:\unity\Hub\2021.3.45f2c1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.Serialization.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Flow.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Tilemap.Extras">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Tilemap.Extras.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Animation.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Animation.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.InternalAPIEngineBridge.001">
+      <HintPath>Library\ScriptAssemblies\Unity.InternalAPIEngineBridge.001.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VSCode.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VSCode.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.PixelPerfect">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.PixelPerfect.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Tilemap.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Tilemap.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="PsdPlugin">
+      <HintPath>Library\ScriptAssemblies\PsdPlugin.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualStudio.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualStudio.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Core.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.State.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Burst.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Burst.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.IK.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.IK.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Sprite.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Sprite.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.SettingsProvider.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.SettingsProvider.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Path.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Path.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Psdimporter.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Psdimporter.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Flow">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEditor.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>Library\ScriptAssemblies\Unity.InputSystem.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Rider.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Rider.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.PlasticSCM.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.PlasticSCM.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Tilemap.Extras.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Tilemap.Extras.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.InternalAPIEditorBridge.001">
+      <HintPath>Library\ScriptAssemblies\Unity.InternalAPIEditorBridge.001.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Core">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>Library\ScriptAssemblies\Unity.Mathematics.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.IK.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.IK.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>Library\ScriptAssemblies\Unity.Burst.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Aseprite.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Aseprite.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Shared.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Shared.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.InputSystem.ForUI">
+      <HintPath>Library\ScriptAssemblies\Unity.InputSystem.ForUI.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Animation.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Animation.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.PixelPerfect.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.PixelPerfect.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Timeline.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Timeline.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.Mathematics.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Mathematics.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Aseprite.Common">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Aseprite.Common.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Common.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.SpriteShape.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.SpriteShape.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.Common.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Editor.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.2D.SpriteShape.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.SpriteShape.Runtime.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.State">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="Unity.AssetBundleBrowser.Editor.csproj">
+      <Project>{C0140F10-726B-D5A4-AA5B-11E8E4B5BB33}</Project>
+      <Name>Unity.AssetBundleBrowser.Editor</Name>
+    </ProjectReference>
+    <ProjectReference Include="PlayFabSDKEditor.csproj">
+      <Project>{07129468-A8B6-04AF-EB21-FF37B9DD650D}</Project>
+      <Name>PlayFabSDKEditor</Name>
+    </ProjectReference>
+    <ProjectReference Include="PlayFabEditorExtensions.csproj">
+      <Project>{23066770-E3A1-77B0-FA87-576420708420}</Project>
+      <Name>PlayFabEditorExtensions</Name>
+    </ProjectReference>
+    <ProjectReference Include="PlayFab.csproj">
+      <Project>{32D463F5-E237-D2FA-5D78-E02EE3D02CE6}</Project>
+      <Name>PlayFab</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
